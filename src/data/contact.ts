@@ -13,7 +13,7 @@ const phone = (display: string): PhoneNumber => ({
 });
 
 export const contact = {
-  emails: ['contactus@sanjivanifish.com', 'matin.sayed@sanjivanigroup.org.in'],
+  emails: ['contact@sanjivaniedge.com'],
   customerCare: [phone('+91 83295 06329'), phone('+91 92845 23732')],
   bulkSales: [phone('+91 84461 10726')],
   /** Number used for the WhatsApp chat button */
